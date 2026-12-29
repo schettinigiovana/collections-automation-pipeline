@@ -1,0 +1,22 @@
+{
+  "segments": {
+    "standard": [
+      {"step": "R-7",  "day": -7, "channel": "email", "template": "reminder"},
+      {"step": "D+1",  "day": 1,  "channel": "email", "template": "due_notice"},
+      {"step": "D+7",  "day": 7,  "channel": "email", "template": "follow_up"},
+      {"step": "D+15", "day": 15, "channel": "call",  "template": "call_script"},
+      {"step": "D+30", "day": 30, "channel": "email", "template": "escalation"},
+      {"step": "D+60", "day": 60, "channel": "call",  "template": "final_notice"},
+      {"step": "D+90", "day": 90, "channel": "review", "template": "manager_review"}
+    ],
+    "high_risk": [
+      {"step": "R-10", "day": -10, "channel": "email", "template": "reminder"},
+      {"step": "D+1",  "day": 1,   "channel": "call",  "template": "call_script"},
+      {"step": "D+5",  "day": 5,   "channel": "email", "template": "follow_up"},
+      {"step": "D+15", "day": 15,  "channel": "email", "template": "escalation"},
+      {"step": "D+45", "day": 45,  "channel": "call",  "template": "final_notice"},
+      {"step": "D+75", "day": 75,  "channel": "review", "template": "manager_review"}
+    ]
+  },
+  "high_risk_rule": {"max_days_past_due": 90, "min_past_due_share": 0.60, "min_past_due_amount": 1000}
+}
