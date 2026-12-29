@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 280" font-family="Arial, sans-serif" font-size="13">
+<title>Simulated DSO and delinquency, manual and automated process</title>
+<rect width="720" height="280" fill="#fff"/>
+<g font-weight="bold" font-size="15"><text x="40" y="26">Month-end DSO (days)</text><text x="500" y="26">Unpaid 90+ days (% billed)</text></g>
+<path d="M40 220H364M500 220H700" stroke="#98A2B3"/>
+<g fill="none" stroke-width="3"><polyline stroke="#98A2B3" points="40,73 67,69 94,64 121,69 148,72 175,70 202,70 229,60 256,64 283,65 310,63 337,70 364,67"/><polyline stroke="#1F3A5F" points="40,127 67,118 94,122 121,122 148,126 175,121 202,118 229,114 256,124 283,120 310,118 337,123 364,120"/></g>
+<text x="372" y="71" fill="#667085">Manual: 77</text><text x="372" y="124" fill="#1F3A5F">Automated: 50</text>
+<text x="40" y="240" fill="#667085">Month 6</text><text x="364" y="240" fill="#667085" text-anchor="end">Month 18</text>
+<rect x="520" y="81" width="65" height="139" fill="#98A2B3"/><rect x="615" y="129" width="65" height="91" fill="#1F3A5F"/>
+<g text-anchor="middle"><text x="552" y="73">10.0%</text><text x="647" y="121">6.5%</text><text x="552" y="240">Manual</text><text x="647" y="240">Automated</text></g>
+<text x="40" y="268" fill="#667085" font-size="11">Synthetic data. The result depends on the assumptions in simulation.py.</text>
+</svg>
